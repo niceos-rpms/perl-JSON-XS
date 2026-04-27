@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/JSON-XS"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-JSON-XS",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-JSON-XS"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:4.04-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1de4ac96937f705af03c3a6cee5f36c76cd40bb5e785dca143198689f688ecfe"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7c00bc8aac3db9160484731782f5e7dbf48b3b5995d16825808cea148d52a07b"
+        }
+      ],
+      "purl": "pkg:rpm/perl-JSON-XS@4.04-1?epoch=1",
+      "type": "library",
+      "version": "4.04-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8eff1e9f304c5625b59ab7b42258415f6d3e3681c1ddab6b725518a018a7f5e0"
+        }
+      ],
+      "name": "JSON-XS-4.04.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/JSON/JSON-XS-4.04.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "JSON-XS-4.04.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/JSON-XS"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-JSON-XS",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-JSON-XS"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:4.04-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1de4ac96937f705af03c3a6cee5f36c76cd40bb5e785dca143198689f688ecfe"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7c00bc8aac3db9160484731782f5e7dbf48b3b5995d16825808cea148d52a07b"
+        }
+      ],
+      "purl": "pkg:rpm/perl-JSON-XS@4.04-1?epoch=1",
+      "type": "library",
+      "version": "4.04-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

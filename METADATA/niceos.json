@@ -1,0 +1,119 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-json-xs:perl-json-xs:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(Canary::Stability)",
+      "perl(Config)",
+      "perl(Data::Dumper)",
+      "perl(Encode)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Getopt::Long)",
+      "perl(Storable)",
+      "perl(Test)",
+      "perl(Test::Harness)",
+      "perl(Test::More)",
+      "perl(Tie::Array)",
+      "perl(Tie::Hash)",
+      "perl(Types::Serialiser)",
+      "perl(XSLoader)",
+      "perl(common::sense)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(warnings)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Test::Harness)",
+      "perl-JSON-XS = 1:4.04-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-JSON-XS@4.04-1?epoch=1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7c00bc8aac3db9160484731782f5e7dbf48b3b5995d16825808cea148d52a07b",
+  "metadata_format": 2,
+  "package_dir": "perl-JSON-XS",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-JSON-XS.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "JSON-XS-4.04.tar.gz",
+        "gost12": "a2e4c6ed92f8fe1c855f582ae5ad71b7260ff80f5d1273ae406d43f2ead255ab",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "JSON-XS-4.04.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/JSON/JSON-XS-4.04.tar.gz",
+        "sha256": "8eff1e9f304c5625b59ab7b42258415f6d3e3681c1ddab6b725518a018a7f5e0",
+        "size": 87082,
+        "token": "https://cpan.metacpan.org/modules/by-module/JSON/JSON-XS-4.04.tar.gz",
+        "wanted": "JSON-XS-4.04.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": "1",
+    "evr": "1:4.04-1",
+    "gost12": "2105c0cdd44126986313145ab834fdf3538063e48be64edc6874eac3820c0dd1",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-JSON-XS",
+    "preprocessed_sha256": "f9b1f3e5cdfa28fc8123e9c4fbc74860c02c5b332444bb0c071257e5a9a9620c",
+    "release": "1",
+    "sha256": "1de4ac96937f705af03c3a6cee5f36c76cd40bb5e785dca143198689f688ecfe",
+    "summary": "Fast and correct JSON serialization for Perl",
+    "url": "https://metacpan.org/release/JSON-XS",
+    "version": "4.04"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

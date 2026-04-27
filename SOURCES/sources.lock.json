@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "JSON-XS-4.04.tar.gz",
+      "gost12": "a2e4c6ed92f8fe1c855f582ae5ad71b7260ff80f5d1273ae406d43f2ead255ab",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "JSON-XS-4.04.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/JSON/JSON-XS-4.04.tar.gz",
+      "sha256": "8eff1e9f304c5625b59ab7b42258415f6d3e3681c1ddab6b725518a018a7f5e0",
+      "size": 87082,
+      "token": "https://cpan.metacpan.org/modules/by-module/JSON/JSON-XS-4.04.tar.gz",
+      "wanted": "JSON-XS-4.04.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-JSON-XS",
+    "dir_policy": "spec-basename",
+    "epoch": "1",
+    "evr": "1:4.04-1",
+    "name": "perl-JSON-XS",
+    "release": "1",
+    "version": "4.04"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-JSON-XS.spec",
+    "gost12": "2105c0cdd44126986313145ab834fdf3538063e48be64edc6874eac3820c0dd1",
+    "preprocessed_sha256": "f9b1f3e5cdfa28fc8123e9c4fbc74860c02c5b332444bb0c071257e5a9a9620c",
+    "sha256": "1de4ac96937f705af03c3a6cee5f36c76cd40bb5e785dca143198689f688ecfe"
+  }
+}
